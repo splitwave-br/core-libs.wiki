@@ -5,24 +5,14 @@
 
 Pacote | Descrição
 -- | --
-@splitwave-br/core | Entidades, enums, exceptions e VO base
 @splitwave-br/queue | Lógica de filas com RMQ, processors e serviço de queue
-@splitwave-br/context-service | Provedor de contexto da requisição HTTP
-@splitwave-br/events | Eventos de domínio para integração entre serviços
-@splitwave-br/health | Healthcheck customizado
-@splitwave-br/acquirers | Conectores e integrações com adquirentes externos
 
 
 <hr>
 <h2>📊 Estrutura do Projeto</h2>
 <pre><code class="language-bash">core-libs/
 ├── packages/
-│   ├── core/
 │   ├── queue/
-│   ├── context-service/
-│   ├── events/
-│   ├── health/
-│   └── acquirers/
 ├── .changeset/
 ├── .github/
 ├── tsconfig.base.json
